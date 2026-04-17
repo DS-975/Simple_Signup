@@ -7,7 +7,7 @@ urlpatterns = [
          LoginView.as_view(template_name = 'sign/login.html'), 
          name='login'),
     path('logout/', 
-         LogoutView.as_view(template_name = 'sign/logout.html'), 
+         LogoutView.as_view(template_name = 'sign/logout.html', http_method_names=['post', 'get']), 
          name='logout'),
     path('signup/', 
          BaseRegisterView.as_view(template_name = 'sign/signup.html'), 

@@ -1,5 +1,7 @@
 {% extends "main.html" %}
 
 {% block content %}
-<h2> Вы вышли из системы </h2>
+<h2>Вы вышли из системы</h2>
+<p>Спасибо за посещение!</p>
+<a href="{% url 'login' %}">Войти снова</a>
 {% endblock %}
